@@ -1,0 +1,201 @@
+
+/* Longshore Development - Main Stylesheet */
+
+
+/* 1. Global colour variables */
+
+:root {
+    --background: #151719;
+    --surface: #222629;
+    --text-primary: #F1EEE8;
+    --text-secondary: #AAA9A5;
+    --accent: #E78342;
+    --border: #414448;
+}
+
+
+/* 2. Basic page reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* 3. Main page styling */
+
+body {
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* 4. Header layout */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+    background: rgba(21, 23, 25, 0.96);
+    backdrop-filter: blur(12px);
+
+}
+
+
+/* 5. Logo */
+
+.logo img {
+    display: block;
+    width: 400px;
+    height: auto;
+}
+
+
+/* 6. Navigation */
+
+nav {
+    background: rgba(34, 38, 41, 0.85);
+    border: 1px solid var(--border);
+    border-radius: 60px;
+    padding: 10px 18px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 18px;
+}
+
+nav a {
+    display: block;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    padding: 16px 26px;
+    border-radius: 50px;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--accent);
+    color: #151719;
+}
+
+
+/* 7. Hero section */
+
+.hero {
+    min-height: 750px;
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 80px;
+    padding: 90px 8%;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-label {
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.15;
+    margin-bottom: 30px;
+}
+
+.hero-description {
+    max-width: 650px;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: #151719;
+    padding: 13px 26px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #F19A60;
+}
+
+
+/* 8. Destination panels */
+
+.destination-panels {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.destination-card {
+    display: flex;
+    align-items: center;
+    min-height: 105px;
+    padding: 25px 30px;
+    background: rgba(34, 38, 41, 0.85);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.destination-number {
+    color: var(--accent);
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-right: 25px;
+}
+
+.destination-name {
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.destination-arrow {
+    margin-left: auto;
+    color: var(--accent);
+    font-size: 1.4rem;
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+    background: rgba(45, 49, 51, 0.95);
+    border-color: var(--accent);
+    transform: translateX(6px);
+}
+
+.destination-card:hover .destination-arrow {
+    transform: translate(4px, -4px);
+}
